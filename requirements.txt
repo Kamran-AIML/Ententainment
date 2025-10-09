@@ -73,7 +73,7 @@ Markdown
 markdown-it-py
 MarkupSafe
 mdurl
-mexc-api
+#mexc-api
 ml_dtypes
 mpmath
 multidict
@@ -157,3 +157,4 @@ wheel
 wrapt
 yarl
 zipp
+
