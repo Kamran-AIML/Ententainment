@@ -40,7 +40,7 @@ openai_client = OpenAI(api_key=OPENAI_API_KEY) if OPENAI_API_KEY else None
 
 # Load music generation model (this might take time on first run)
 print("Loading MusicGen model...")
-music_synthesiser = pipeline("text-to-audio", "facebook/musicgen-small")
+music_synthesiser = pipeline("text-to-audio", "facebook/musicgen-tiny")
 print("MusicGen model loaded successfully!")
 
 # Create FastAPI app
@@ -379,4 +379,5 @@ async def health_check():
 if __name__ == "__main__":
     import uvicorn
     print("Starting Unified AI Generation API...")
+
     uvicorn.run(app, host="0.0.0.0", port=8000)
