@@ -113,7 +113,7 @@ async def generate_image(request: TextPrompt):
         image_bytes = None
         for part in response.candidates[0].content.parts:
             if part.inline_data is not None:
-                image_bytes = base64.b64decode(part.inline_data.data)
+                image_bytes = part.inline_data.data
                 break
 
         if not image_bytes:
